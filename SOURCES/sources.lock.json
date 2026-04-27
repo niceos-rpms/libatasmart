@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libatasmart-0.19.tar.xz",
+      "gost12": "43d733a0f47c4164d2dca64b8c4f05b4f7a210094a730b0056f376cb174e22ab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libatasmart-0.19.tar.xz",
+      "remote_url": "https://0pointer.de/public/libatasmart-0.19.tar.xz",
+      "sha256": "61f0ea345f63d28ab2ff0dc352c22271661b66bf09642db3a4049ac9dbdb0f8d",
+      "size": 251204,
+      "token": "https://0pointer.de/public/libatasmart-0.19.tar.xz",
+      "wanted": "libatasmart-0.19.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libatasmart",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.19-1",
+    "name": "libatasmart",
+    "release": "1",
+    "version": "0.19"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libatasmart.spec",
+    "gost12": "a6711a44c39bc964a92b2f9489574c599672ccb4d3a31c40514b60b75541beb7",
+    "preprocessed_sha256": "184267198f24cc0d663515b61ff99d04dfe59ded90f40cc9afa7786007ae56da",
+    "sha256": "b43a472b4705dd13b9ab8986da1357a313697b6fbdc1c474079fb48e28b9fbb8"
+  }
+}

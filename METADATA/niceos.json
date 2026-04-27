@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libatasmart:libatasmart:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "pkgconfig"
+    ],
+    "Requires": [
+      "libatasmart(x86-64) = 0.19-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libatasmart@0.19-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f41a727f63bf42dd90de24028f5fa1add755c573dabfce54f7ae901813adaeff",
+  "metadata_format": 2,
+  "package_dir": "libatasmart",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libatasmart.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libatasmart-0.19.tar.xz",
+        "gost12": "43d733a0f47c4164d2dca64b8c4f05b4f7a210094a730b0056f376cb174e22ab",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libatasmart-0.19.tar.xz",
+        "remote_url": "https://0pointer.de/public/libatasmart-0.19.tar.xz",
+        "sha256": "61f0ea345f63d28ab2ff0dc352c22271661b66bf09642db3a4049ac9dbdb0f8d",
+        "size": 251204,
+        "token": "https://0pointer.de/public/libatasmart-0.19.tar.xz",
+        "wanted": "libatasmart-0.19.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.19-1",
+    "gost12": "a6711a44c39bc964a92b2f9489574c599672ccb4d3a31c40514b60b75541beb7",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libatasmart",
+    "preprocessed_sha256": "184267198f24cc0d663515b61ff99d04dfe59ded90f40cc9afa7786007ae56da",
+    "release": "1",
+    "sha256": "b43a472b4705dd13b9ab8986da1357a313697b6fbdc1c474079fb48e28b9fbb8",
+    "summary": "Library for accessing S.M.A.R.T. features of ATA disks",
+    "url": "https://0pointer.de/blog/projects/being-smart.html",
+    "version": "0.19"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "0pointer.de"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://0pointer.de/blog/projects/being-smart.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libatasmart",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libatasmart"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.19-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b43a472b4705dd13b9ab8986da1357a313697b6fbdc1c474079fb48e28b9fbb8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f41a727f63bf42dd90de24028f5fa1add755c573dabfce54f7ae901813adaeff"
+        }
+      ],
+      "purl": "pkg:rpm/libatasmart@0.19-1",
+      "type": "library",
+      "version": "0.19-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "61f0ea345f63d28ab2ff0dc352c22271661b66bf09642db3a4049ac9dbdb0f8d"
+        }
+      ],
+      "name": "libatasmart-0.19.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://0pointer.de/public/libatasmart-0.19.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libatasmart-0.19.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://0pointer.de/blog/projects/being-smart.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libatasmart",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libatasmart"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.19-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b43a472b4705dd13b9ab8986da1357a313697b6fbdc1c474079fb48e28b9fbb8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f41a727f63bf42dd90de24028f5fa1add755c573dabfce54f7ae901813adaeff"
+        }
+      ],
+      "purl": "pkg:rpm/libatasmart@0.19-1",
+      "type": "library",
+      "version": "0.19-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
